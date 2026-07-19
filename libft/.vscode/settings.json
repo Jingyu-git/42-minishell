@@ -1,0 +1,13 @@
+{
+	"editor.insertSpaces": false,
+	"editor.detectIndentation": false,
+	"editor.tabSize": 4,
+  	"editor.renderWhitespace": "all",
+  	"files.trimTrailingWhitespace": true,
+  	"files.insertFinalNewline": true,
+  	"norminette.command": "norminette",
+  	"norminette.fileregex": "^ft.*\\.[ch]$",
+  	"editor.formatOnSave": false,
+	"42header.username": "jingywu",
+  	"42header.email": "<marvin@42.fr>"
+}
